@@ -1,0 +1,2 @@
+/* App-level layout reset — all page-level styling lives in index.css */
+main { flex: 1; }
